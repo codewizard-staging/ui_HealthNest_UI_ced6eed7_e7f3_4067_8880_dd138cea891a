@@ -1,0 +1,96 @@
+{
+
+"availability": [
+    {
+        "key": "AvailabiltyId",
+        "type": "keyid",
+        "UIComponentTitle": "Availability"
+    }
+    
+    ,{
+        "key": "Type",
+        "label": "Type",
+        "type": "dropdown",
+        "valueId": "Value",
+        "nameId": "Name",
+        "contentId": "Name",
+        "source": "BookingType",
+        "enum": true,
+        "editable": true,
+        "validators": [
+             "isNumber"
+        ]
+                            }
+    ,{
+        "key": "DayOfWeek",
+        "label": "DayOfWeek",
+        "type": "dropdown",
+        "valueId": "Value",
+        "nameId": "Name",
+        "contentId": "Name",
+        "source": "Day",
+        "enum": true,
+        "editable": true,
+        "validators": [
+             "isNumber"
+        ]
+                            }
+    ,{
+        "key": "SpecificDate",
+        "label": "SpecificDate",
+        "type": "date",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+]
+
+,"slotslots": [
+    {
+        "key": "SlotId",
+        "type": "keyid",
+        "UIComponentTitle": "Slots",
+        "child": true,
+        "parent": "slot",
+        "property": "Slots",
+        "values": []
+    }
+    ,{
+        "key": "Date",
+        "label": "Date",
+        "type": "date",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "StartTime",
+        "label": "StartTime",
+        "type": "time",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "EndTime",
+        "label": "EndTime",
+        "type": "time",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "SlotBookedAppointment",
+        "label": "BookedAppointment",
+        "type": "dropdown",
+        "valueId": "AppointmentId",
+        "nameId": "AppointmentId",
+        "contentId": "AppointmentId",
+        "source": "Appointment",
+        "create": true,
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+]
+}

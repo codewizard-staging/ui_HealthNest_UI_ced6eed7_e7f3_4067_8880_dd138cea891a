@@ -1,0 +1,79 @@
+{
+
+"doctor": [
+    {
+        "key": "DoctorId",
+        "type": "keyid",
+        "UIComponentTitle": "Doctor"
+    }
+        ,{
+        "key": "Userkey",
+        "label": "Userkey",
+        "type": "text",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "FullName",
+        "label": "FullName",
+        "type": "text",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "Email",
+        "label": "Email",
+        "type": "text",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "Gender",
+        "label": "Gender",
+        "type": "dropdown",
+        "valueId": "Value",
+        "nameId": "Name",
+        "contentId": "Name",
+        "source": "Gender",
+        "enum": true,
+        "editable": true,
+        "validators": [
+             "isNumber"
+        ]
+                            }
+    ,{
+        "key": "DateOfBirth",
+        "label": "DateOfBirth",
+        "type": "date",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "DoctorImage",
+        "label": "DoctorImage",
+        "type": "doc",
+        "accept": ".JPG,.JPEG,.PNG,.PDF,.TXT,.DOC,.DOCX,.XLS,.XLSX",
+        "width": "30%",
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+    ,{
+        "key": "DoctorSpeciality",
+        "label": "Speciality",
+        "type": "dropdown",
+        "valueId": "DocSpeId",
+        "nameId": "Name",
+        "contentId": "Name",
+        "source": "Specialty",
+        "create": true,
+        "editable": true,
+        "validators": [
+                    ]
+                            }
+]
+}
